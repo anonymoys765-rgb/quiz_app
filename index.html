@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master | Test Your Knowledge</title>
+    <meta name="description" content="A premium multiple-choice quiz game to test your knowledge across various topics.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="app-container">
+        <!-- Start Screen -->
+        <section id="start-screen" class="screen active">
+            <div class="content-wrapper">
+                <h1 class="app-title">Quiz<span class="highlight">Master</span></h1>
+                <p class="app-subtitle">Challenge yourself with our premium quiz experience.</p>
+                <div class="info-badges">
+                    <span class="badge"><i class="icon">?</i> 5 Questions</span>
+                    <span class="badge"><i class="icon">⏱</i> No Time Limit</span>
+                </div>
+                <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+            </div>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen hidden">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="quiz-meta">
+                    <span id="question-count">Question 1/5</span>
+                    <span id="score-display">Score: 0</span>
+                </div>
+            </div>
+            
+            <div class="question-container">
+                <h2 id="question-text">Question goes here?</h2>
+            </div>
+
+            <div class="options-container" id="options-container">
+                <!-- Options will be injected here -->
+            </div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="btn secondary-btn hidden">Next Question</button>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen hidden">
+            <div class="content-wrapper">
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <span class="total">/ 5</span>
+                </div>
+                <h2 id="result-title">Nice Try!</h2>
+                <p id="result-message">You completed the quiz.</p>
+                <button id="restart-btn" class="btn primary-btn">Play Again</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
